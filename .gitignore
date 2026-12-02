@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 模型文件（体积大，首次运行自动下载，不入库）
+models/*.pt
+models/*.onnx
+
+# 运行产物
+alerts/*
+!alerts/.gitkeep
+logs/*
+!logs/.gitkeep
+runs/
+output*.mp4
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
